@@ -49,7 +49,7 @@ export const MultiStepLoader = ({
           else if (offset > 2) opacity = 0.05; // 3+ slots below (queued up)
           else if (offset < -2) opacity = 0; // 3+ slots above (completely hidden)
 
-          const yPos = offset * 110;
+          const yPos = offset * 160;
 
           return (
             <motion.div
